@@ -1,0 +1,8 @@
+{
+  "name": "i-said-dont",
+  "version": "0.1.0",
+  "description": "Keeps the limits you state in chat and checks the work against them.",
+  "author": { "name": "smhndz", "url": "https://github.com/smhndz" },
+  "repository": "https://github.com/smhndz/i-said-dont",
+  "license": "MIT"
+}

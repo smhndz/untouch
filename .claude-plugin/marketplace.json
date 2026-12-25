@@ -1,0 +1,7 @@
+{
+  "name": "i-said-dont",
+  "owner": { "name": "smhndz" },
+  "plugins": [
+    { "name": "i-said-dont", "source": "./", "description": "Keeps the limits you state in chat and checks the work against them." }
+  ]
+}

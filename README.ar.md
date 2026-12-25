@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# i-said-dont
+# untouch
 
 كتبت للذكاء الاصطناعي "لا تلمس مجلد `vendor`"، وبعد أربعين خطوة عدّل عليه.
 
@@ -19,8 +19,8 @@
 </div>
 
 ```text
-/plugin marketplace add smhndz/i-said-dont
-/plugin install i-said-dont@i-said-dont
+/plugin marketplace add smhndz/untouch
+/plugin install untouch@untouch
 ```
 
 <div dir="rtl">
@@ -30,7 +30,7 @@
 </div>
 
 ```bash
-npx skills add smhndz/i-said-dont
+npx skills add smhndz/untouch
 ```
 
 <div dir="rtl">

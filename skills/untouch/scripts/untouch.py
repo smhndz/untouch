@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Keep the limits a user states in chat, and check the work against them.
 
-Python 3.8+ and git, nothing else. Everything is stored in .i-said-dont/ in
+Python 3.8+ and git, nothing else. Everything is stored in .untouch/ in
 the project, which ignores itself, so it never shows up in the user's commits.
 """
 import argparse
@@ -13,15 +13,15 @@ import subprocess
 import sys
 import time
 
-STORE = ".i-said-dont"
+STORE = ".untouch"
 SKIP_DIRS = {".git", STORE, "node_modules", ".venv", "__pycache__", ".pytest_cache"}  # not the user's work
 EDIT_TOOLS = {"Edit", "Write", "MultiEdit", "NotebookEdit"}
 SHELL_TOOLS = {"Bash", "PowerShell"}
 PATCH_FILE = re.compile(r"^\*\*\* (?:(?:Add|Update|Delete) File|Move to): (.+?)\s*$", re.M)
 
 # A skill's description alone did not make the agent record limits, so this is said at session start.
-REMINDER = """i-said-dont is active. When a user message says what must not happen or must stay as it is \
-(don't touch X, only change Y, no comments, don't commit, in any language), load the i-said-dont skill and \
+REMINDER = """untouch is active. When a user message says what must not happen or must stay as it is \
+(don't touch X, only change Y, no comments, don't commit, in any language), load the untouch skill and \
 record that limit before your next edit or command, even if the task looks small. Run its script with: %s "%s\""""
 
 
@@ -336,7 +336,7 @@ def cmd_hook(args):
     rules = load(root)["rules"]
     name = event.get("hook_event_name")
     if name == "SessionStart":
-        print(REMINDER % (os.environ.get("SAID_PYTHON", "python3"), os.path.abspath(__file__).replace(os.sep, "/")))
+        print(REMINDER % (os.environ.get("UNTOUCH_PYTHON", "python3"), os.path.abspath(__file__).replace(os.sep, "/")))
         if rules:
             print("Limits the user set in this project, still in force:\n"
                   + "\n".join(describe(r) for r in rules))
@@ -364,7 +364,7 @@ def main(argv=None):
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser(prog="said.py", description=__doc__.split("\n")[0])
+    parser = argparse.ArgumentParser(prog="untouch.py", description=__doc__.split("\n")[0])
     sub = parser.add_subparsers(dest="cmd", required=True)
     add = sub.add_parser("add", help="keep a limit the user stated")
     add.add_argument("said", help="the user's own words")
@@ -388,7 +388,7 @@ def main(argv=None):
         commands = {"add": cmd_add, "list": cmd_list, "check": cmd_check, "drop": cmd_drop}
         return commands[args.cmd](find_root(os.getcwd()), args)
     except (Problem, ValueError, OSError) as e:
-        print("i-said-dont: %s" % e, file=sys.stderr)
+        print("untouch: %s" % e, file=sys.stderr)
         return 1 if args.cmd == "hook" else 2
 
 

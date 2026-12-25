@@ -1,7 +1,7 @@
 {
-  "name": "i-said-dont",
+  "name": "untouch",
   "owner": { "name": "smhndz" },
   "plugins": [
-    { "name": "i-said-dont", "source": "./", "description": "Keeps the limits you state in chat and checks the work against them." }
+    { "name": "untouch", "source": "./", "description": "Keeps the limits you state in chat and checks the work against them." }
   ]
 }

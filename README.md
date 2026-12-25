@@ -1,4 +1,4 @@
-# i-said-dont
+# untouch
 
 **Your coding agent keeps the limits you state in chat.**
 
@@ -21,14 +21,14 @@ Needs git and Python 3.8 or newer.
 **Claude Code**
 
 ```text
-/plugin marketplace add smhndz/i-said-dont
-/plugin install i-said-dont@i-said-dont
+/plugin marketplace add smhndz/untouch
+/plugin install untouch@untouch
 ```
 
 **Codex and other agents** (records and checks, but does not block; not tested in Codex yet)
 
 ```bash
-npx skills add smhndz/i-said-dont
+npx skills add smhndz/untouch
 ```
 
 ## Use
@@ -51,11 +51,11 @@ In a [study of 20,574 real coding-agent sessions](https://arxiv.org/abs/2605.294
 
 ## Good to know
 
-- Limits live in `.i-said-dont/` in your project. It stays out of your commits, and deleting it forgets everything.
+- Limits live in `.untouch/` in your project. It stays out of your commits, and deleting it forgets everything.
 - Edits made through a shell command are not blocked. They are caught when the agent tries to finish, and it is sent back once.
 - If you edit a protected file yourself, the agent is told to leave your change alone and mention it.
 - It adds some delay, often 10 to 30 seconds in my test chats.
-- I have not shown that it lowers the number of broken limits. In 14 short test chats without it, Claude Haiku broke none. If your agent ignores a limit in real work, please [open an issue](https://github.com/smhndz/i-said-dont/issues) with the task.
+- I have not shown that it lowers the number of broken limits. In 14 short test chats without it, Claude Haiku broke none. If your agent ignores a limit in real work, please [open an issue](https://github.com/smhndz/untouch/issues) with the task.
 
 ## License
 

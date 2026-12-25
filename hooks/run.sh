@@ -3,8 +3,8 @@
 here=$(cd "$(dirname "$0")" && pwd)
 for py in python3 python py; do
   if "$py" -c "" </dev/null >/dev/null 2>&1; then
-    SAID_PYTHON=$py exec "$py" "$here/../skills/i-said-dont/scripts/said.py" hook
+    UNTOUCH_PYTHON=$py exec "$py" "$here/../skills/untouch/scripts/untouch.py" hook
   fi
 done
-echo "i-said-dont: Python 3 was not found, so limits are not enforced" >&2
+echo "untouch: Python 3 was not found, so limits are not enforced" >&2
 exit 1

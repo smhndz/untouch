@@ -1,6 +1,6 @@
-<div dir="rtl">
+<h1 align="center"><img src="assets/cover.png" alt="غلاف برتقالي: مئات المؤشرات تشير إلى كلمة untouch ولا يلمسها أي منها"></h1>
 
-# untouch
+<div dir="rtl">
 
 كتبت للذكاء الاصطناعي "لا تلمس مجلد `vendor`"، وبعد أربعين خطوة عدّل عليه.
 
@@ -46,5 +46,15 @@ npx skills add smhndz/untouch
 اعتبرها حزام أمان. إن كانت عندك مهمة يخالف فيها الذكاء الاصطناعي شرطك، أرسلها في issue.
 
 التفاصيل وما لا تستطيع فعله في [النسخة الإنكليزية](README.md). الرخصة MIT.
+
+## من نفس المجموعة
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>تكشف الأخطاء المخفية</td>
+    <td align="center" width="33%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a><br><b>unrush</b><br>تجيب قبل أن تعدّل</td>
+    <td align="center" width="33%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>تبني نظاماً كاملاً</td>
+  </tr>
+</table>
 
 </div>

@@ -11,13 +11,7 @@
 
 You said "don't touch `vendor/`". Forty tool calls later, it touched `vendor/`. This skill writes your limit down when you say it, blocks edits that break it, and checks the real files before the agent may finish.
 
-```text
-you    Don't touch src/auth. Clean up the login flow.
-agent  Edit src/auth/login.py
-
-       Blocked. The user set this limit:
-       #1 "Don't touch src/auth" (do not change: src/auth)
-```
+![You say: don't touch src/auth. The agent tries to edit src/auth/login.py and is blocked. The file is not changed.](assets/demo-en.svg)
 
 ## Install
 
@@ -126,11 +120,14 @@ In a [study of 20,574 real coding-agent sessions](https://arxiv.org/abs/2605.294
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>Stops hidden errors</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a><br><b>unrush</b><br>Answers before it edits</td>
-    <td align="center" width="33%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>Builds a whole system</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhide"><img src="https://raw.githubusercontent.com/smhndz/unhide/main/assets/cover.png" alt="unhide"></a><br><b>unhide</b><br>Stops hidden errors</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unrush"><img src="https://raw.githubusercontent.com/smhndz/unrush/main/assets/cover.png" alt="unrush"></a><br><b>unrush</b><br>Answers before it edits</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/topout"><img src="https://raw.githubusercontent.com/smhndz/topout/main/assets/cover.png" alt="topout"></a><br><b>topout</b><br>Builds a whole system</td>
+    <td align="center" width="25%"><a href="https://github.com/smhndz/unhand"><img src="https://raw.githubusercontent.com/smhndz/unhand/main/assets/cover.png" alt="unhand"></a><br><b>unhand</b><br>Writes in your handwriting</td>
   </tr>
 </table>
+
+If untouch saved you some trouble, a star helps other people find it.
 
 ## License
 

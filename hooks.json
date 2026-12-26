@@ -1,0 +1,30 @@
+{
+  "untouch": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "\"./hooks/run.cmd\" antigravity",
+        "timeout": 15
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"./hooks/run.cmd\" antigravity",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "\"./hooks/run.cmd\" antigravity",
+        "timeout": 60
+      }
+    ]
+  }
+}

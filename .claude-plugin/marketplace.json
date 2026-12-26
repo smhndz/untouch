@@ -1,7 +1,14 @@
 {
   "name": "untouch",
-  "owner": { "name": "smhndz" },
+  "description": "Keeps the limits you state in chat.",
+  "owner": {
+    "name": "smhndz"
+  },
   "plugins": [
-    { "name": "untouch", "source": "./", "description": "Keeps the limits you state in chat and checks the work against them." }
+    {
+      "name": "untouch",
+      "source": "./",
+      "description": "Keeps the limits you state in chat and checks the work against them."
+    }
   ]
 }

@@ -1,8 +1,18 @@
 {
   "name": "untouch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Keeps the limits you state in chat and checks the work against them.",
-  "author": { "name": "smhndz", "url": "https://github.com/smhndz" },
+  "author": {
+    "name": "smhndz",
+    "url": "https://github.com/smhndz"
+  },
+  "homepage": "https://github.com/smhndz/untouch",
   "repository": "https://github.com/smhndz/untouch",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "guardrails",
+    "constraints",
+    "instructions",
+    "code-safety"
+  ]
 }

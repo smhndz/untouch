@@ -1,0 +1,42 @@
+{
+  "name": "untouch",
+  "version": "0.2.0",
+  "description": "Keeps the limits you state in chat and checks the work against them.",
+  "author": {
+    "name": "smhndz",
+    "url": "https://github.com/smhndz"
+  },
+  "homepage": "https://github.com/smhndz/untouch",
+  "repository": "https://github.com/smhndz/untouch",
+  "license": "MIT",
+  "keywords": [
+    "guardrails",
+    "constraints",
+    "instructions",
+    "code-safety"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex.json",
+  "interface": {
+    "displayName": "Untouch",
+    "shortDescription": "Keeps the limits you state in chat",
+    "longDescription": "Say what must not happen, such as \"don't touch the auth folder\". Untouch writes the limit down, blocks edits and commands that break it, and checks the real files before the agent finishes.",
+    "developerName": "smhndz",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Don't touch the auth folder. Clean up the login flow.",
+      "Only change this file."
+    ],
+    "websiteURL": "https://github.com/smhndz/untouch",
+    "supportURL": "https://github.com/smhndz/untouch/issues",
+    "brandColor": "#FF4A2B",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}

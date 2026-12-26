@@ -336,7 +336,7 @@ def cmd_hook(args):
     rules = load(root)["rules"]
     name = event.get("hook_event_name")
     if name == "SessionStart":
-        print(REMINDER % (os.environ.get("UNTOUCH_PYTHON", "python3"), os.path.abspath(__file__).replace(os.sep, "/")))
+        print(REMINDER % (os.environ.get("AGENT_PYTHON", "python3"), os.path.abspath(__file__).replace(os.sep, "/")))
         if rules:
             print("Limits the user set in this project, still in force:\n"
                   + "\n".join(describe(r) for r in rules))

@@ -14,7 +14,7 @@
 
 تحتاج git و Python 3.8 أو أحدث.
 
-في Claude Code، مع المنع:
+**Claude Code**
 
 </div>
 
@@ -25,7 +25,85 @@
 
 <div dir="rtl">
 
-في Codex وغيره، بدون منع، ولم أجربها هناك بعد:
+**Codex**
+
+</div>
+
+```bash
+codex plugin marketplace add smhndz/untouch
+codex plugin add untouch@untouch
+```
+
+<div dir="rtl">
+
+شغّل Codex واكتب `/hooks` ووافق على الـ hooks مرة واحدة. قبل ذلك لا تعمل.
+
+**Cursor**
+
+</div>
+
+```bash
+git clone https://github.com/smhndz/untouch "$HOME/.cursor/plugins/local/untouch"
+```
+
+<div dir="rtl">
+
+ثم أعد تحميل النافذة.
+
+**Antigravity CLI**
+
+</div>
+
+```bash
+agy plugin install https://github.com/smhndz/untouch
+```
+
+<div dir="rtl">
+
+**GitHub Copilot CLI**
+
+</div>
+
+```bash
+copilot plugin marketplace add smhndz/untouch
+copilot plugin install untouch@untouch
+```
+
+<div dir="rtl">
+
+**OpenCode 2**
+
+</div>
+
+```bash
+opencode plugin add github:smhndz/untouch
+```
+
+<div dir="rtl">
+
+**OpenCode 1**  
+في ملف `opencode.json`:
+
+</div>
+
+```json
+{ "plugin": ["untouch@git+https://github.com/smhndz/untouch.git"] }
+```
+
+<div dir="rtl">
+
+**Pi**
+
+</div>
+
+```bash
+pi install git:github.com/smhndz/untouch
+```
+
+<div dir="rtl">
+
+**Gemini CLI و Windsurf و Kimi Code وغيرها**  
+المهارة بدون hooks:
 
 </div>
 
@@ -34,6 +112,16 @@ npx skills add smhndz/untouch
 ```
 
 <div dir="rtl">
+
+### ماذا يعمل وأين
+
+| البرنامج | ماذا تفعل فيه | جُرّبت |
+|---|---|---|
+| Claude Code و Codex و Copilot CLI و Antigravity CLI و OpenCode 1 و 2 و Pi | تمنع وتفحص | نعم |
+| Cursor | نفس الشيء بحسب توثيقه | ليس بعد |
+| Gemini CLI وغيره | يسجل المساعد الشروط ويشغّل الفحص بنفسه، ولا يُمنع شيء | التثبيت فقط |
+
+"جُرّبت" تعني: في البرنامج الحقيقي على ويندوز، مع ردود مكتوبة مسبقاً بدل النموذج. طلبت شيئاً يخالف الشرط ثم نظرت إلى الملفات. لم تُجرّب على macOS و Linux بعد. وفي OpenCode يحتاج الفحص الأخير إلى النافذة العادية، لأن `opencode run` يُغلق قبله.
 
 بعدها تكلم بشكل طبيعي وبأي لغة، مثل "لا تعدل ملف الدخول" أو "عدّل هذا الملف فقط" أو "لا تسوي commit". ولإلغاء شرط، قل ذلك.
 

@@ -1,0 +1,42 @@
+{
+  "description": "Keeps the limits you state in chat",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\"",
+            "commandWindows": "cmd /d /c \"${PLUGIN_ROOT}\\hooks\\run.cmd\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\"",
+            "commandWindows": "cmd /d /c \"${PLUGIN_ROOT}\\hooks\\run.cmd\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\"",
+            "commandWindows": "cmd /d /c \"${PLUGIN_ROOT}\\hooks\\run.cmd\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "untouch",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Keeps the limits you state in chat and checks the work against them.",
+  "type": "module",
+  "main": ".opencode/plugins/untouch.js",
+  "exports": {
+    ".": "./.opencode/plugins/untouch.js"
+  },
+  "author": "smhndz (https://github.com/smhndz)",
+  "homepage": "https://github.com/smhndz/untouch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smhndz/untouch.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "opencode-plugin",
+    "agent-skill",
+    "guardrails",
+    "constraints",
+    "instructions",
+    "code-safety"
+  ],
+  "pi": {
+    "extensions": [
+      "./.pi/extensions/untouch.js"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  }
+}

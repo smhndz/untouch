@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "bash": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "powershell": "& \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "timeoutSec": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "bash": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "powershell": "& \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "timeoutSec": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "bash": "sh \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "powershell": "& \"${PLUGIN_ROOT}/hooks/run.cmd\" copilot",
+            "timeoutSec": 60
+          }
+        ]
+      }
+    ]
+  }
+}

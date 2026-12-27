@@ -1,0 +1,50 @@
+name: Report a problem / الإبلاغ عن مشكلة
+description: Something in untouch does not work as it should / شيء في untouch لا يعمل كما يجب
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: 'Write in English or Arabic. This page is public, so leave out keys, names and private code.
+
+
+      اكتب بالعربية أو الإنكليزية. هذه الصفحة عامة، فلا تضع مفاتيح أو أسماء أو كوداً خاصاً.'
+- type: textarea
+  id: what
+  attributes:
+    label: The limit you gave, and what happened / القيد الذي ذكرته، وما الذي حدث
+    description: 'Copy your sentence as you wrote it, then say what was changed or blocked.
+
+      انسخ جملتك كما كتبتها، ثم اذكر ما الذي تغيّر أو مُنع.'
+  validations:
+    required: true
+- type: dropdown
+  id: agent
+  attributes:
+    label: AI agent / المساعد
+    options:
+    - Claude Code
+    - Codex
+    - Cursor
+    - Antigravity CLI
+    - GitHub Copilot CLI
+    - OpenCode
+    - Pi
+    - Gemini CLI
+    - Another one (name it below)
+  validations:
+    required: true
+- type: dropdown
+  id: system
+  attributes:
+    label: System / النظام
+    options:
+    - Windows
+    - macOS
+    - Linux
+  validations:
+    required: true
+- type: textarea
+  id: error
+  attributes:
+    label: Error text, versions, anything else / نص الخطأ والإصدارات وأي شيء آخر
